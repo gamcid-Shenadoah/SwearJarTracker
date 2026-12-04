@@ -1,0 +1,56 @@
+[
+    {
+        "record_id": 1,
+        "name": "Mark",
+        "incident_date": "2026-12-01",
+        "profanity_level": "Low",
+        "fee": 5,
+        "payment_date": "2026-12-02",
+        "payment_status": "Paid"
+    },
+    {
+        "record_id": 2,
+        "name": "Kiel",
+        "incident_date": "2026-12-01",
+        "profanity_level": "Medium",
+        "fee": 10,
+        "payment_date": "",
+        "payment_status": "Not Paid Yet"
+    },
+    {
+        "record_id": 3,
+        "name": "Kiel (again)",
+        "incident_date": "2026-12-02",
+        "profanity_level": "Low",
+        "fee": 5,
+        "payment_date": "",
+        "payment_status": "Not Paid Yet"
+    },
+    {
+        "record_id": 4,
+        "name": "Ardiel",
+        "incident_date": "2026-12-02",
+        "profanity_level": "High",
+        "fee": 20,
+        "payment_date": "2026-12-03",
+        "payment_status": "Paid"
+    },
+    {
+        "record_id": 5,
+        "name": "Joaquin",
+        "incident_date": "2026-12-03",
+        "profanity_level": "Medium",
+        "fee": 10,
+        "payment_date": "",
+        "payment_status": "Not Paid Yet"
+    },
+    {
+        "record_id": 6,
+        "name": "Karen",
+        "incident_date": "2026-12-03",
+        "profanity_level": "Low",
+        "fee": 5,
+        "payment_date": "2026-12-04",
+        "payment_status": "Paid"
+    }
+]
